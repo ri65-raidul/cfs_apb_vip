@@ -80,7 +80,7 @@ Override widths at compile time:
 
 ## UVM Architecture
 
-![Tesbench Block Diagram](docs/testbench_diagram.jpg)
+<img src="docs/testbench_diagram.jpg" alt="Testbench Block Diagram" width="400">
 
 ```
 uvm_test
